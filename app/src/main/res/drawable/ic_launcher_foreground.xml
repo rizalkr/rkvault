@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="24.0"
+    android:viewportHeight="24.0">
+    <!-- Center the 24x24 icon in the 108x108 safe zone by scaling and translating, but vector doesn't support that easily.
+         Instead I will use smaller coordinates and group scaling. -->
+    <group
+        android:scaleX="2.0"
+        android:scaleY="2.0"
+        android:translateX="6.0"
+        android:translateY="6.0">
+        <path
+            android:fillColor="#10B981"
+            android:pathData="M12,1L3,5v6c0,5.55 3.84,10.74 9,12c5.16,-1.26 9,-6.45 9,-12V5l-9,-4zM12,18.01c-3.14,0 -5.68,-2.54 -5.68,-5.68 0,-3.14 2.54,-5.68 5.68,-5.68 3.14,0 5.68,2.54 5.68,5.68 0,3.14 -2.54,5.68 -5.68,5.68zM12,8.44c-2.14,0 -3.88,1.74 -3.88,3.88 0,1.55 0.91,2.88 2.22,3.5l-0.84,3.0h4.94l-0.84,-3.0c1.32,-0.61 2.22,-1.95 2.22,-3.5 0,-2.14 -1.74,-3.88 -3.88,-3.88z" />
+    </group>
+</vector>
